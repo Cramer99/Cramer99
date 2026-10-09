@@ -16,7 +16,13 @@
 
 - 📫 Let’s connect! [linkedin.com/in/jen-cramer](https://www.linkedin.com/in/jen-cramer/)  
 
+### Showcase Projects & Dashboards
 
+* 🚛 **[Fleet Maintenance KPI & Operations Dashboard](https://public.tableau.com/app/profile/jennifer.cramer/viz/FleetMaintenanceKPI/Dashboard2)**  
+  *An interactive Tableau dashboard analyzing maintenance efficiency, repair order lifecycles, and operational cost metrics to drive data-informed fleet management.*[cite: 1]
+* 🗺️ **[Tableau Public Data Visualization Portfolio](https://public.tableau.com/app/profile/jennifer.cramer/vizzes)**  
+  *A collection of interactive visual stories exploring environmental metrics, spatial patterns, and operational analytics.*
+  
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/jen-cramer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jen-cramer" height="30" width="40" />
