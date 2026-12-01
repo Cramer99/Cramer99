@@ -19,7 +19,7 @@
 ### Showcase Projects & Dashboards
 
 * 🚛 **[Fleet Maintenance KPI & Operations Dashboard](https://public.tableau.com/app/profile/jennifer.cramer/viz/FleetMaintenanceKPI/Dashboard2)**  
-  *An interactive Tableau dashboard analyzing maintenance efficiency, repair order lifecycles, and operational cost metrics to drive data-informed fleet management.*[cite: 1]
+  *An interactive Tableau dashboard analyzing maintenance efficiency, repair order lifecycles, and operational cost metrics to drive data-informed fleet management.*
 * 🗺️ **[Tableau Public Data Visualization Portfolio](https://public.tableau.com/app/profile/jennifer.cramer/vizzes)**  
   *A collection of interactive visual stories exploring environmental metrics, spatial patterns, and operational analytics.*
   
