@@ -6,11 +6,11 @@
    
 - 🔎 Exploring resale fashion trends and environmental data  
 
-- 🛠️ Skilled in ArcGIS, Python (Pandas), and data visualization
+- 🛠️ Skilled in ArcGIS, Python, and data visualization
   
-- 🌱 I’m currently learning **Google Data Analytics**
+- 🌱 I’m currently learning **Google Advanced Data Analytics**
 
- - 🔭 I’m currently working on **Tableau**
+ - 🔭 I’m currently working on **Arc GIS Pro**
 
 - 📫 How to reach me jcramer06@gmail.com
 
