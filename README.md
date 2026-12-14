@@ -1,12 +1,14 @@
-<h1 align="center">Hi, I'm Cramer99</h1>
+<h1 align="center">Hi, I'm Jen Cramer</h1>
 <h3 align="center">Sustainability-Driven Data Analyst & Lifelong Learner</h3>
 
+
+-🐟 Biologist turned data analyst, with 20 years supporting NOAA Fisheries programs as a field observer, trainer and data manager. Awarded a NOAA Fisheries Bronze Medal for modernizing data collection systems.
 
 - 🌱 Passionate about sustainability, data analysis, and GIS mapping
    
 - 🔎 Exploring resale fashion trends and environmental data  
 
-- 🛠️ Skilled in ArcGIS, Python, and data visualization
+- 🛠️ **Tools:** Excel, SQL, R, Python (pandas), Tableau, ArcGIS Pro
   
 - 🌱 I’m currently learning **Google Advanced Data Analytics**
 
