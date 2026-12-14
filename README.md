@@ -18,9 +18,11 @@
 
 ### Showcase Projects & Dashboards
 
-* 🚛 **[Fleet Maintenance KPI & Operations Dashboard](https://public.tableau.com/app/profile/jennifer.cramer/viz/FleetMaintenanceKPI/Dashboard2)**  
+* **[Fleet Maintenance KPI & Operations Dashboard](https://public.tableau.com/app/profile/jennifer.cramer/viz/FleetMaintenanceKPI/Dashboard2)**  
   *An interactive Tableau dashboard analyzing maintenance efficiency, repair order lifecycles, and operational cost metrics to drive data-informed fleet management.*
-* 🗺️ **[Tableau Public Data Visualization Portfolio](https://public.tableau.com/app/profile/jennifer.cramer/vizzes)**  
+* **[PFAS Clothing Ban](https://github.com/Cramer99/pfas-clothing-ban-map)**  
+  *An ArcGIS Pro map of current and scheduled US state bans on PFAS in clothing.*  
+* **[Tableau Public Data Visualization Portfolio](https://public.tableau.com/app/profile/jennifer.cramer/vizzes)**  
   *A collection of interactive visual stories exploring environmental metrics, spatial patterns, and operational analytics.*
   
 <h3 align="left">Connect with me:</h3>
