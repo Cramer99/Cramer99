@@ -2,7 +2,7 @@
 <h3 align="center">Sustainability-Driven Data Analyst & Lifelong Learner</h3>
 
 
--🐟 Biologist turned data analyst, with 20 years supporting NOAA Fisheries programs as a field observer, trainer and data manager. Awarded a NOAA Fisheries Bronze Medal for modernizing data collection systems.
+- 🐟 Biologist turned data analyst, with 20 years supporting NOAA Fisheries programs as a field observer, trainer and data manager. Awarded a NOAA Fisheries Bronze Medal for modernizing data collection systems.
 
 - 🌱 Passionate about sustainability, data analysis, and GIS mapping
    
